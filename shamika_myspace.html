@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>~~*~~ ShAmIkA'z PaGe ~~*~~ [BEST VIEWED IN IE6]</title>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --hot-pink: #ff00cc;
+    --electric-blue: #00ffff;
+    --neon-green: #00ff00;
+    --yellow: #ffff00;
+    --orange: #ff6600;
+    --purple: #cc00ff;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background-color: #000033;
+    background-image: 
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Ccircle cx='10' cy='10' r='1' fill='%23ff00cc' opacity='0.5'/%3E%3C/svg%3E");
+    font-family: 'VT323', monospace;
+    color: #ff00cc;
+    overflow-x: hidden;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext y='28' font-size='28'%3E⭐%3C/text%3E%3C/svg%3E") 16 16, auto;
+  }
+
+  /* GLITCH ANIMATION */
+  @keyframes glitch {
+    0% { transform: translate(0); clip-path: none; filter: none; }
+    2% { transform: translate(-4px, 2px); filter: hue-rotate(90deg) saturate(5); }
+    4% { transform: translate(4px, -2px); clip-path: inset(10% 0 80% 0); }
+    6% { transform: translate(-2px, 4px); filter: invert(1); }
+    8% { transform: translate(0); clip-path: none; filter: none; }
+    20% { transform: translate(3px, -3px); filter: hue-rotate(180deg); }
+    22% { transform: translate(-3px, 3px); clip-path: inset(50% 0 30% 0); }
+    24% { transform: translate(0); clip-path: none; filter: none; }
+    100% { transform: translate(0); }
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    10% { transform: translate(-3px, -2px) rotate(-1deg); }
+    20% { transform: translate(3px, 2px) rotate(1deg); }
+    30% { transform: translate(-3px, 2px) rotate(0deg); }
+    40% { transform: translate(3px, -2px) rotate(1deg); }
+    50% { transform: translate(-2px, 3px) rotate(-1deg); }
+    60% { transform: translate(2px, -3px) rotate(0deg); }
+    70% { transform: translate(-3px, -3px) rotate(-1deg); }
+    80% { transform: translate(3px, 3px) rotate(1deg); }
+    90% { transform: translate(-2px, 2px) rotate(0deg); }
+  }
+
+  @keyframes flash {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+
+  @keyframes colorFlash {
+    0% { color: #ff00cc; }
+    16% { color: #00ffff; }
+    33% { color: #00ff00; }
+    49% { color: #ffff00; }
+    66% { color: #ff6600; }
+    83% { color: #cc00ff; }
+    100% { color: #ff00cc; }
+  }
+
+  @keyframes bgFlash {
+    0% { background-color: #000033; }
+    25% { background-color: #330000; }
+    50% { background-color: #003300; }
+    75% { background-color: #330033; }
+    100% { background-color: #000033; }
+  }
+
+  @keyframes scrollLeft {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+
+  @keyframes scrollRight {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+
+  @keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+
+  @keyframes skew {
+    0%, 100% { transform: skewX(0deg); }
+    25% { transform: skewX(10deg); }
+    75% { transform: skewX(-10deg); }
+  }
+
+  @keyframes borderFlash {
+    0% { border-color: #ff00cc; }
+    25% { border-color: #00ffff; }
+    50% { border-color: #00ff00; }
+    75% { border-color: #ffff00; }
+    100% { border-color: #ff00cc; }
+  }
+
+  @keyframes zoomPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+
+  @keyframes glitchText {
+    0% { text-shadow: 2px 0 #ff00cc, -2px 0 #00ffff; }
+    25% { text-shadow: -4px 0 #ff0000, 4px 0 #0000ff; }
+    50% { text-shadow: 4px 0 #00ff00, -4px 0 #ff00cc; }
+    75% { text-shadow: -2px 0 #ffff00, 2px 0 #cc00ff; }
+    100% { text-shadow: 2px 0 #ff00cc, -2px 0 #00ffff; }
+  }
+
+  /* TICKER TAPE */
+  .ticker-wrap {
+    overflow: hidden;
+    background: #000;
+    border-top: 3px solid #ff00cc;
+    border-bottom: 3px solid #00ffff;
+    padding: 5px 0;
+    animation: bgFlash 0.5s infinite;
+  }
+  .ticker {
+    white-space: nowrap;
+    display: inline-block;
+    animation: scrollLeft 8s linear infinite;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 14px;
+    animation: colorFlash 0.3s infinite, scrollLeft 8s linear infinite;
+  }
+
+  /* HEADER */
+  .page-header {
+    text-align: center;
+    padding: 20px;
+    animation: shake 0.3s infinite, bgFlash 1s infinite;
+    border-bottom: 5px dashed #ff00cc;
+  }
+  .page-header h1 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: clamp(20px, 4vw, 48px);
+    animation: glitchText 0.2s infinite, colorFlash 0.4s infinite;
+    margin: 0;
+    letter-spacing: 4px;
+  }
+  .subtitle {
+    font-size: 20px;
+    animation: colorFlash 0.3s infinite;
+    white-space: nowrap;
+    overflow: hidden;
+    display: block;
+  }
+
+  /* STARS ROW */
+  .stars-row {
+    text-align: center;
+    font-size: 30px;
+    animation: flash 0.5s infinite, shake 0.4s infinite;
+    padding: 5px;
+  }
+
+  /* LAYOUT */
+  .layout {
+    display: grid;
+    grid-template-columns: 280px 1fr 250px;
+    gap: 10px;
+    padding: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* PANELS */
+  .panel {
+    border: 4px solid #ff00cc;
+    background: rgba(0,0,50,0.8);
+    padding: 10px;
+    animation: borderFlash 0.5s infinite, shake 0.5s infinite;
+    position: relative;
+    overflow: hidden;
+  }
+  .panel::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(transparent, rgba(255,0,204,0.05), transparent);
+    animation: spin 3s linear infinite;
+    pointer-events: none;
+  }
+
+  .panel-title {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 11px;
+    text-align: center;
+    padding: 5px;
+    margin-bottom: 8px;
+    animation: colorFlash 0.4s infinite;
+    border-bottom: 2px solid;
+    animation: colorFlash 0.4s infinite, borderFlash 0.5s infinite;
+  }
+
+  /* PROFILE PIC */
+  .profile-pic-container {
+    text-align: center;
+    margin: 10px 0;
+    animation: bounce 1s infinite;
+  }
+  .profile-pic {
+    width: 150px;
+    height: 150px;
+    border: 6px solid;
+    animation: borderFlash 0.3s infinite, spin 8s linear infinite;
+    background: linear-gradient(45deg, #ff00cc, #00ffff, #00ff00, #ffff00, #ff00cc);
+    background-size: 400%;
+    animation: borderFlash 0.3s infinite, spin 8s linear infinite, rainbow 2s linear infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    margin: 0 auto;
+    border-radius: 10px;
+  }
+
+  /* NAME */
+  .name-display {
+    text-align: center;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 14px;
+    animation: colorFlash 0.2s infinite, shake 0.3s infinite;
+    margin: 5px 0;
+  }
+
+  /* ABOUT ME */
+  .about-text {
+    font-size: 18px;
+    line-height: 1.4;
+    animation: colorFlash 0.6s infinite;
+  }
+
+  /* STATUS */
+  .status {
+    background: #000;
+    border: 2px dashed;
+    animation: borderFlash 0.4s infinite, shake 0.3s infinite;
+    padding: 8px;
+    font-size: 18px;
+    margin: 5px 0;
+  }
+
+  /* MUSIC PLAYER */
+  .music-player {
+    background: #000;
+    border: 3px solid #00ff00;
+    padding: 10px;
+    animation: borderFlash 0.4s infinite, shake 0.4s infinite;
+    text-align: center;
+  }
+  .now-playing {
+    animation: colorFlash 0.3s infinite;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    display: block;
+    margin: 5px 0;
+  }
+  .track-scroll {
+    white-space: nowrap;
+    display: block;
+    animation: scrollLeft 6s linear infinite;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+  }
+  .music-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 8px;
+  }
+  .music-btn {
+    background: #ff00cc;
+    border: none;
+    color: #000;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 8px;
+    padding: 5px 8px;
+    cursor: pointer;
+    animation: flash 0.7s infinite;
+  }
+  .music-btn:hover { background: #00ffff; }
+
+  /* FRIENDS */
+  .friends-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .friend-item {
+    text-align: center;
+    border: 2px solid;
+    padding: 5px;
+    animation: borderFlash 0.5s infinite, shake 0.5s infinite;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .friend-item:hover { background: rgba(255,0,204,0.2); }
+  .friend-emoji {
+    font-size: 28px;
+    display: block;
+    animation: bounce 0.8s infinite;
+  }
+
+  /* INTERESTS */
+  .interest-tag {
+    display: inline-block;
+    background: #ff00cc;
+    color: #000;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 8px;
+    padding: 3px 6px;
+    margin: 2px;
+    animation: flash 0.6s infinite;
+  }
+
+  /* COMMENTS */
+  .comment {
+    border: 2px solid;
+    padding: 8px;
+    margin: 5px 0;
+    animation: borderFlash 0.5s infinite, skew 1s infinite;
+    font-size: 16px;
+  }
+  .comment-author {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    animation: colorFlash 0.4s infinite;
+    margin-bottom: 4px;
+  }
+
+  /* MIDDLE COLUMN */
+  .middle-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* BLOG */
+  .blog-post {
+    border: 3px double;
+    padding: 10px;
+    animation: borderFlash 0.4s infinite;
+    font-size: 17px;
+  }
+  .blog-date {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 8px;
+    animation: colorFlash 0.5s infinite;
+    margin-bottom: 5px;
+  }
+  .blog-title {
+    font-size: 22px;
+    animation: colorFlash 0.3s infinite, shake 0.4s infinite;
+    margin-bottom: 5px;
+  }
+
+  /* MOOD */
+  .mood-display {
+    text-align: center;
+    font-size: 40px;
+    animation: bounce 0.5s infinite, spin 4s linear infinite;
+  }
+
+  /* BLINKY STUFF */
+  .blink {
+    animation: flash 0.5s infinite;
+  }
+  .blink-slow {
+    animation: flash 1s infinite;
+  }
+
+  /* VISITOR COUNTER */
+  .counter {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 20px;
+    text-align: center;
+    background: #000;
+    border: 3px inset #ff00cc;
+    padding: 10px;
+    animation: colorFlash 0.3s infinite, shake 0.3s infinite;
+    letter-spacing: 6px;
+  }
+
+  /* ZODIAC */
+  .zodiac-big {
+    font-size: 60px;
+    text-align: center;
+    display: block;
+    animation: spin 3s linear infinite, colorFlash 0.3s infinite;
+  }
+
+  /* MARQUEE */
+  .marquee-wrap {
+    overflow: hidden;
+    background: #000;
+    padding: 5px;
+    border: 2px solid #ff00cc;
+    animation: borderFlash 0.4s infinite;
+    margin: 5px 0;
+  }
+  .marquee-inner {
+    white-space: nowrap;
+    display: inline-block;
+    animation: scrollRight 10s linear infinite;
+    font-size: 16px;
+    animation: colorFlash 0.4s infinite, scrollRight 10s linear infinite;
+  }
+
+  /* DIVIDER */
+  .glitch-divider {
+    height: 6px;
+    background: linear-gradient(90deg, #ff00cc, #00ffff, #00ff00, #ffff00, #cc00ff, #ff00cc);
+    background-size: 400%;
+    animation: rainbow 0.5s linear infinite, shake 0.3s infinite;
+    margin: 5px 0;
+  }
+
+  /* FLOATING ELEMENTS */
+  .floating-star {
+    position: fixed;
+    font-size: 24px;
+    pointer-events: none;
+    animation: float-around 4s ease-in-out infinite;
+  }
+  @keyframes float-around {
+    0% { transform: translate(0,0) rotate(0deg); opacity: 1; }
+    50% { transform: translate(20px, -30px) rotate(180deg); opacity: 0.5; }
+    100% { transform: translate(0,0) rotate(360deg); opacity: 1; }
+  }
+
+  /* GLITCH OVERLAY */
+  .glitch-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    animation: glitchOverlay 3s infinite;
+  }
+  @keyframes glitchOverlay {
+    0%, 95% { opacity: 0; }
+    96% { opacity: 1; background: rgba(255,0,204,0.1); clip-path: inset(20% 0 60% 0); }
+    97% { opacity: 1; background: rgba(0,255,255,0.1); clip-path: inset(60% 0 10% 0); }
+    98% { opacity: 0; }
+    99% { opacity: 1; background: rgba(255,255,0,0.05); clip-path: inset(40% 0 40% 0); }
+    100% { opacity: 0; }
+  }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 12px; }
+  ::-webkit-scrollbar-track { background: #000; }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(#ff00cc, #00ffff);
+    animation: rainbow 1s infinite;
+  }
+
+  /* TABLE LAYOUT FOR SMALLER SCREENS */
+  @media (max-width: 900px) {
+    .layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .progress-bar {
+    height: 12px;
+    background: #000;
+    border: 2px solid;
+    margin: 4px 0;
+    overflow: hidden;
+    animation: borderFlash 0.4s infinite;
+  }
+  .progress-fill {
+    height: 100%;
+    animation: rainbow 0.5s linear infinite, zoomPulse 0.5s infinite;
+    background: linear-gradient(90deg, #ff00cc, #00ffff, #00ff00);
+    background-size: 400%;
+  }
+
+  .gif-like {
+    width: 100%;
+    height: 60px;
+    background: repeating-linear-gradient(
+      45deg,
+      #ff00cc 0px, #ff00cc 10px,
+      #000 10px, #000 20px,
+      #00ffff 20px, #00ffff 30px,
+      #000 30px, #000 40px
+    );
+    background-size: 80px 80px;
+    animation: move-stripes 0.5s linear infinite;
+    margin: 5px 0;
+  }
+  @keyframes move-stripes {
+    0% { background-position: 0 0; }
+    100% { background-position: 80px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- GLITCH OVERLAY -->
+<div class="glitch-overlay"></div>
+
+<!-- FLOATING STARS -->
+<div class="floating-star" style="top:10%;left:5%;animation-delay:0s;">⭐</div>
+<div class="floating-star" style="top:30%;left:90%;animation-delay:0.5s;">💫</div>
+<div class="floating-star" style="top:60%;left:3%;animation-delay:1s;">✨</div>
+<div class="floating-star" style="top:80%;left:85%;animation-delay:1.5s;">⭐</div>
+<div class="floating-star" style="top:50%;left:50%;animation-delay:2s;">🌟</div>
+
+<!-- TOP TICKER -->
+<div class="ticker-wrap">
+  <span class="ticker">
+    ★ WELCOME 2 SHAMIKA'Z PAGE ★ DONT STEAL MY LAYOUT OR ILL FIND U ★ LINKIN PARK 4EVER ★ IN THE END IT DOESNT EVEN MATTER ★ IM SO MISUNDERSTOOD ★ GEMINI GANG ★ BEST VIEW IE6 800x600 ★ NO POSERS ALLOWED ★ LEAVE A COMMENT OR UR DEAD 2 ME ★ LIMP BIZKIT RULEZ ★ xoxo shamika xoxo ★
+  </span>
+</div>
+
+<!-- HEADER -->
+<div class="page-header">
+  <h1>~~*~~ ShAmIkA'Z MySpAcE ~~*~~</h1>
+  <span class="subtitle">
+    ✦ ur not cool enough 4 this page ✦ jk lol... OR AM I?? ✦
+  </span>
+  <div class="stars-row">★ ★ ★ ♡ ★ ★ ★ 💀 ★ ★ ★ ♡ ★ ★ ★</div>
+  <div class="gif-like"></div>
+</div>
+
+<!-- MARQUEE 1 -->
+<div class="marquee-wrap">
+  <span class="marquee-inner">
+    ♫♪ NOW PLAYING: LINKIN PARK - IN THE END ♫♪ &nbsp;&nbsp;&nbsp; 💀 CRAWLING IN MY SKIIIIIN 💀 &nbsp;&nbsp;&nbsp; ♫ LIMP BIZKIT - NOOKIE ♫ &nbsp;&nbsp;&nbsp; 🔥 KEEP ROLLIN ROLLIN ROLLIN 🔥 &nbsp;&nbsp;&nbsp;
+  </span>
+</div>
+
+<div class="glitch-divider"></div>
+
+<!-- MAIN LAYOUT -->
+<div class="layout">
+
+  <!-- LEFT COLUMN -->
+  <div>
+    <!-- PROFILE -->
+    <div class="panel">
+      <div class="panel-title">💀 SHAMIKA'Z INFO 💀</div>
+      <div class="profile-pic-container">
+        <div class="profile-pic">🖤</div>
+      </div>
+      <div class="name-display">xX_ShAmIkA_Xx</div>
+      <div class="glitch-divider"></div>
+      <div style="font-size:16px; animation: colorFlash 0.5s infinite, shake 0.4s infinite;">
+        <p>🌙 <b>Name:</b> SHaMiKa</p>
+        <p>💀 <b>Age:</b> 16 (!!!!!)</p>
+        <p>♊ <b>Sign:</b> GEMINI ♊</p>
+        <p>📍 <b>Loc:</b> Ur worst nightmare lol</p>
+        <p>💔 <b>Status:</b> it's complicated</p>
+        <p>🎵 <b>Mood:</b> angsty 24/7</p>
+      </div>
+
+      <div class="glitch-divider"></div>
+
+      <!-- MOOD -->
+      <div class="panel-title">CURRENT MOOD</div>
+      <div class="mood-display">😤</div>
+      <div style="text-align:center; font-size:18px; animation:colorFlash 0.3s infinite;">
+        soooo WHATEVER rn omg
+      </div>
+    </div>
+
+    <br>
+
+    <!-- MUSIC -->
+    <div class="panel">
+      <div class="panel-title">🎵 SHAMIKA'Z PLAYLIST 🎵</div>
+      <div class="music-player">
+        <div class="now-playing blink">♪ NOW PLAYING ♪</div>
+        <div class="track-scroll">LINKIN PARK - IN THE END ★ LIMP BIZKIT - NOOKIE ★ LINKIN PARK - CRAWLING ★ EVANESCENCE - BRING ME TO LIFE ★ LIMP BIZKIT - ROLLIN ★ LINKIN PARK - NUMB ★</div>
+        <div class="music-buttons">
+          <button class="music-btn">|◄◄</button>
+          <button class="music-btn">■</button>
+          <button class="music-btn" style="background:#00ffff">► PLAY</button>
+          <button class="music-btn">►►|</button>
+        </div>
+      </div>
+      <br>
+      <div style="font-size:15px; animation:colorFlash 0.4s infinite;">
+        🔥 TOP SONGS 4 LIFE:<br>
+        1. In The End - LP<br>
+        2. Nookie - LB<br>
+        3. Crawling - LP<br>
+        4. Rollin' - LB<br>
+        5. Numb - LP<br>
+        6. Break Stuff - LB<br>
+        7. Bring Me 2 Life - Evanescence<br>
+      </div>
+    </div>
+
+    <br>
+
+    <!-- VISITOR COUNTER -->
+    <div class="panel">
+      <div class="panel-title">👁️ VISITORS 👁️</div>
+      <div class="counter">004,207</div>
+      <div style="text-align:center; font-size:14px; animation:flash 0.5s infinite; margin-top:5px;">
+        OMG SO MANY FANS xD
+      </div>
+    </div>
+  </div>
+
+  <!-- MIDDLE COLUMN -->
+  <div class="middle-col">
+
+    <!-- STATUS -->
+    <div class="panel">
+      <div class="panel-title">📢 SHAMIKA'Z STATUS</div>
+      <div class="status">
+        💀 shamika is: <span class="blink" style="font-size:20px; color:#ffff00;">
+          "nobody understands me. except linkin park. linkin park GETS IT. ugh."
+        </span>
+      </div>
+    </div>
+
+    <!-- ABOUT ME -->
+    <div class="panel">
+      <div class="panel-title">🖤 ABOUT ME 🖤</div>
+      <div class="about-text">
+        <p class="blink-slow">heyyy im shamika and ur on MY page so bow down lmaooo jk jk</p>
+        <p>im a gemini ♊ which means im LITERALLY TWO PEOPLE at once and thats why nobody understands me ok?? dont even try</p>
+        <p>i luv linkin park with my ENTIRE HEART 💔 chester is literally a god and mike shinoda could never do wrong. also limp bizkit goes SO HARD dont @ me</p>
+        <p>im basically emo but like, scene-emo? idk labels r 4 soup cans lol</p>
+        <p style="animation: colorFlash 0.2s infinite, shake 0.2s infinite;">IF U TALK 2 ME ABOUT BRITNEY SPEARS I WILL BLOCK U IMMEDIATELY NO EXCEPTIONS</p>
+        <p>i write poetry sumtimes. its dark. u probably wouldnt understand it. its very deep.</p>
+      </div>
+
+      <div class="glitch-divider"></div>
+
+      <!-- ZODIAC -->
+      <div class="panel-title">♊ GEMINI ZONE ♊</div>
+      <span class="zodiac-big">♊</span>
+      <div style="font-size:16px; animation:colorFlash 0.4s infinite; text-align:center;">
+        GEMINI TRAITS:<br>
+        ✓ two-faced (but make it aesthetic)<br>
+        ✓ talks 2 much<br>
+        ✓ changes mood every 5 mins<br>
+        ✓ EXTREMELY misunderstood<br>
+        ✓ genius level iq tbh<br>
+      </div>
+    </div>
+
+    <!-- BLOG -->
+    <div class="panel">
+      <div class="panel-title">📝 SHAMIKA'Z BLOG 📝</div>
+
+      <div class="blog-post">
+        <div class="blog-date">Tuesday, April 06, 2004 - 11:47 PM</div>
+        <div class="blog-title">nobody gets me (a poem by shamika)</div>
+        <div style="font-size:17px; animation:colorFlash 0.5s infinite;">
+          in the end it doesnt even matter<br>
+          my heart is like glass and its getting shattered<br>
+          linkin park said it first and they were RIGHT<br>
+          im crawling in my skin every night<br>
+          <br>
+          <span class="blink" style="font-size:14px;">- shamika, age 16, not for ur eyes</span>
+        </div>
+      </div>
+
+      <div class="blog-post" style="margin-top:10px;">
+        <div class="blog-date">Monday, April 05, 2004 - 6:13 PM</div>
+        <div class="blog-title">today was SO unfair</div>
+        <div style="font-size:17px; animation:colorFlash 0.6s infinite;">
+          mrs johnson gave me a C on my english essay even tho it was CLEARLY an A+. she just doesnt understand my writing style which is very deep and inspired by LP lyrics. whatever. im going to listen to numb on repeat for 3 hours. bye.
+        </div>
+      </div>
+    </div>
+
+    <!-- INTERESTS -->
+    <div class="panel">
+      <div class="panel-title">💥 SHAMIKA'Z INTERESTS 💥</div>
+      <div>
+        <span class="interest-tag">Linkin Park</span>
+        <span class="interest-tag">Limp Bizkit</span>
+        <span class="interest-tag">Evanescence</span>
+        <span class="interest-tag">being misunderstood</span>
+        <span class="interest-tag">Gemini things</span>
+        <span class="interest-tag">dark poetry</span>
+        <span class="interest-tag">Hot Topic</span>
+        <span class="interest-tag">AIM</span>
+        <span class="interest-tag">glitter</span>
+        <span class="interest-tag">black nail polish</span>
+        <span class="interest-tag">Invader Zim</span>
+        <span class="interest-tag">Nightmare Before Xmas</span>
+        <span class="interest-tag">being deep</span>
+        <span class="interest-tag">MySpace layouts</span>
+        <span class="interest-tag">taking angled selfies</span>
+        <span class="interest-tag">AIM away msgs</span>
+        <span class="interest-tag">Neopets</span>
+      </div>
+
+      <div class="glitch-divider" style="margin-top:8px;"></div>
+
+      <div class="panel-title" style="margin-top:5px;">SKILL BARS (duh)</div>
+      <div style="font-size:14px; animation:colorFlash 0.4s infinite;">
+        Being Misunderstood
+        <div class="progress-bar"><div class="progress-fill" style="width:100%"></div></div>
+        LP Knowledge
+        <div class="progress-bar"><div class="progress-fill" style="width:98%"></div></div>
+        Judging People
+        <div class="progress-bar"><div class="progress-fill" style="width:85%"></div></div>
+        Caring What U Think
+        <div class="progress-bar"><div class="progress-fill" style="width:2%"></div></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div>
+
+    <!-- FRIENDS -->
+    <div class="panel">
+      <div class="panel-title">💀 TOP 8 FRIENDS 💀</div>
+      <div class="friends-grid">
+        <div class="friend-item">
+          <span class="friend-emoji">🖤</span>
+          xX_dark_xx
+        </div>
+        <div class="friend-item">
+          <span class="friend-emoji">💀</span>
+          sk8r_4lyfe
+        </div>
+        <div class="friend-item">
+          <span class="friend-emoji">🌙</span>
+          emo_queen99
+        </div>
+        <div class="friend-item">
+          <span class="friend-emoji">🔥</span>
+          limp_luvr
+        </div>
+        <div class="friend-item">
+          <span class="friend-emoji">⚡</span>
+          LP_4ever
+        </div>
+        <div class="friend-item">
+          <span class="friend-emoji">🖤</span>
+          scene_queeen
+        </div>
+        <div class="friend-item">
+          <span class="friend-emoji">✨</span>
+          glitter_goth
+        </div>
+        <div class="friend-item">
+          <span class="friend-emoji">💔</span>
+          broken_hearted
+        </div>
+      </div>
+    </div>
+
+    <br>
+
+    <!-- COMMENTS -->
+    <div class="panel">
+      <div class="panel-title">💬 COMMENTS (leave 1 or else)</div>
+
+      <div class="comment">
+        <div class="comment-author">sk8r_4lyfe says:</div>
+        omg shamika ur page is sooo cool!! linkin park 4evr!!! add me back plzzzz 🤙
+      </div>
+
+      <div class="comment">
+        <div class="comment-author">emo_queen99 says:</div>
+        ur poem made me cry (in a good way) ur so deep. geminis are the BEST sign dont let anyone tell u different
+      </div>
+
+      <div class="comment">
+        <div class="comment-author">LP_4ever says:</div>
+        IN THE END IT DOESNT EVEN MATTER SHAMIKA!!!! also ur layout is giving me a seizure and i love it
+      </div>
+
+      <div class="comment">
+        <div class="comment-author">xX_dark_xx says:</div>
+        ur my #1 on top 8 right?? right??? pls say yes or im deleting u 😭😭
+      </div>
+
+      <div style="text-align:center; margin-top:10px;">
+        <button style="background:#ff00cc; border:none; color:#000; font-family:'Press Start 2P',monospace; font-size:9px; padding:8px 12px; cursor:pointer; animation:flash 0.5s infinite;">
+          ADD COMMENT
+        </button>
+      </div>
+    </div>
+
+    <br>
+
+    <!-- CONTACT -->
+    <div class="panel">
+      <div class="panel-title">📧 CONTACT SHAMIKA</div>
+      <div style="font-size:16px; text-align:center; animation:colorFlash 0.5s infinite;">
+        <p class="blink">AIM: xxShamikaxx2004</p>
+        <p class="blink-slow">MSN: shamika_4real@hotmail.com</p>
+        <p style="animation:shake 0.3s infinite, colorFlash 0.3s infinite;">🚫 NO CREEPERS 🚫</p>
+        <p>🚫 NO POSERS 🚫</p>
+        <p class="blink">REAL ONES ONLY 💀</p>
+      </div>
+    </div>
+
+    <br>
+
+    <!-- WARNING -->
+    <div class="panel" style="animation: shake 0.2s infinite, borderFlash 0.3s infinite; background: rgba(50,0,0,0.9);">
+      <div class="panel-title" style="color:#ff0000;">⚠️ WARNING ⚠️</div>
+      <div style="font-size:15px; text-align:center; animation:colorFlash 0.2s infinite;">
+        DO NOT STEAL MY LAYOUT<br>
+        DO NOT STEAL MY PICS<br>
+        DO NOT STEAL MY POEMS<br>
+        DO NOT STEAL MY VIBE<br>
+        <span class="blink" style="font-size:20px; color:#ff0000;">I WILL FIND U</span><br>
+        <span style="font-size:30px; animation:spin 1s linear infinite, colorFlash 0.2s infinite; display:inline-block;">💀</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- BOTTOM MARQUEE -->
+<div class="glitch-divider"></div>
+<div class="marquee-wrap" style="margin-top:10px;">
+  <span class="marquee-inner">
+    ♡ thankz 4 visiting shamika's page ♡ u r now officially part of shamika nation ♡ did u leave a comment?? GO LEAVE ONE ♡ gemini power ♡ linkin park saved my life actually ♡ 
+  </span>
+</div>
+<div class="ticker-wrap">
+  <span class="ticker" style="animation: colorFlash 0.2s infinite, scrollLeft 12s linear infinite;">
+    © 2004 SHAMIKA'Z MYSPACE PAGE • MADE WITH LOVE AND ANGER • BEST VIEWED IN INTERNET EXPLORER 6 • 800x600 RESOLUTION • NO POSERS ALLOWED • GEMINI ♊ • LP 4EVER • 
+  </span>
+</div>
+
+<script>
+  // Add random glitch flashes
+  setInterval(() => {
+    const els = document.querySelectorAll('.panel, .blog-post, .comment');
+    const randomEl = els[Math.floor(Math.random() * els.length)];
+    const origBg = randomEl.style.background;
+    randomEl.style.background = ['rgba(255,0,204,0.3)', 'rgba(0,255,255,0.3)', 'rgba(0,255,0,0.2)'][Math.floor(Math.random()*3)];
+    setTimeout(() => { randomEl.style.background = origBg; }, 100);
+  }, 800);
+
+  // Random position jitter on floating stars
+  document.querySelectorAll('.floating-star').forEach(star => {
+    setInterval(() => {
+      star.style.left = (Math.random() * 95) + '%';
+      star.style.top = (Math.random() * 90) + '%';
+    }, 2000 + Math.random() * 2000);
+  });
+
+  // Cursor trail
+  document.addEventListener('mousemove', (e) => {
+    if (Math.random() > 0.7) {
+      const trail = document.createElement('div');
+      trail.textContent = ['★','♡','✦','💀','♊'][Math.floor(Math.random()*5)];
+      trail.style.cssText = `
+        position: fixed;
+        left: ${e.clientX}px;
+        top: ${e.clientY}px;
+        pointer-events: none;
+        z-index: 99999;
+        font-size: ${10 + Math.random() * 20}px;
+        color: hsl(${Math.random()*360}, 100%, 60%);
+        transition: opacity 0.5s, transform 0.5s;
+      `;
+      document.body.appendChild(trail);
+      setTimeout(() => {
+        trail.style.opacity = '0';
+        trail.style.transform = `translateY(-30px) rotate(${Math.random()*180}deg)`;
+      }, 50);
+      setTimeout(() => trail.remove(), 600);
+    }
+  });
+</script>
+</body>
+</html>
